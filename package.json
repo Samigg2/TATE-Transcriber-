@@ -1,0 +1,28 @@
+{
+  "name": "transcriber",
+  "version": "1.0.0",
+  "description": "Tigrinya and Amharic transcription and translation tool",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && ..\\venv\\Scripts\\python.exe app.py",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd frontend && npm install",
+    "setup": "npm run install-all && echo 'Setup complete! Run npm run dev to start'"
+  },
+  "keywords": [
+    "transcription",
+    "translation",
+    "tigrinya",
+    "amharic",
+    "whisper",
+    "vue",
+    "python"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+} 
